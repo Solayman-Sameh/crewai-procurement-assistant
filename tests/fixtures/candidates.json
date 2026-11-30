@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P001",
+    "product_name": "Lenovo ThinkPad E15 Gen 4 Intel Core i5-1235U, 16GB RAM, 512GB SSD",
+    "retailer": "B.TECH Egypt",
+    "url": "https://btech.com/en/lenovo-thinkpad-e15-gen-4-intel-core-i5-16gb-ram-512gb-ssd.html",
+    "snippet": "Lenovo ThinkPad E15 Gen 4, 16GB RAM, 512GB SSD, 15.6 FHD, Black. EGP 31,500."
+  },
+  {
+    "id": "P002",
+    "product_name": "Dell Vostro 3520 Laptop Intel Core i5-1235U, 16GB RAM, 512GB SSD",
+    "retailer": "2B Egypt",
+    "url": "https://2b.com.eg/en/dell-vostro-3520-intel-core-i5-1235u-16gb-ram-512gb-ssd.html",
+    "snippet": "Dell Vostro 3520 15.6 Inch FHD 120Hz, 16GB DDR4, 512GB NVMe SSD. EGP 28,499."
+  },
+  {
+    "id": "P003",
+    "product_name": "HP ProBook 450 G9 Intel Core i5-1235U, 16GB RAM, 512GB SSD",
+    "retailer": "Amazon Egypt",
+    "url": "https://www.amazon.eg/dp/B0BPMM7K4L",
+    "snippet": "HP ProBook 450 G9 Laptop 15.6 FHD, 16GB RAM, 512GB SSD PCIe NVMe. EGP 32,900."
+  },
+  {
+    "id": "P004",
+    "product_name": "Acer Aspire 5 A515 Intel Core i5-1235U, 8GB RAM, 512GB SSD",
+    "retailer": "RayaShop",
+    "url": "https://www.raya-shop.com/acer-aspire-5-a515-intel-core-i5-8gb-512gb.html",
+    "snippet": "Acer Aspire 5 A515-57, Core i5, 8GB RAM, 512GB SSD. EGP 22,000."
+  },
+  {
+    "id": "P005",
+    "product_name": "ASUS ExpertBook B1 B1502 Intel Core i7-1255U, 16GB RAM, 1TB SSD",
+    "retailer": "EgyptLaptop",
+    "url": "https://egyptlaptop.com/asus-expertbook-b1502-i7-16gb-1tb.html",
+    "snippet": "ASUS ExpertBook B1 B1502, Intel Core i7, 16GB RAM, 1TB SSD. EGP 38,500."
+  }
+]

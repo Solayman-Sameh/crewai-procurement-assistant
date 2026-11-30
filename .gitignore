@@ -1,0 +1,12 @@
+env/
+.venv/
+venv/
+.conda-cache/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.zip
+archive/
+reports/

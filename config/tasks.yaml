@@ -1,0 +1,52 @@
+research_task:
+  description: >
+    Search for at least 3 to 5 candidate listings for '{product_category}' in {market}.
+    Requirements: Intended for '{intended_use}'.
+    Budget: Up to {max_unit_price} {currency} per unit.
+    Mandatory specifications: {mandatory_specs}.
+    Target multiple distinct online retailers.
+  expected_output: >
+    A structured JSON list of candidate products containing 'id', 'product_name', 'retailer', 'url', and 'snippet'.
+  agent: product_research_agent
+
+scrape_task:
+  description: >
+    For each candidate product URL discovered by the research agent, extract:
+    1. Verified unit price and currency.
+    2. Availability status (in_stock, out_of_stock, unknown).
+    3. Hardware specifications (RAM in GB, Storage in GB and type SSD/HDD, Processor/Brand).
+    4. Exact brand and model name.
+  expected_output: >
+    A structured JSON list of verified product offers with candidate_id, brand, model, price, currency, specifications, and availability.
+  agent: web_scraping_agent
+
+collect_task:
+  description: >
+    Review and normalize the extracted product offers:
+    1. Standardize RAM capacities (e.g. 16 GB) and Storage (e.g. 512 GB SSD).
+    2. Eliminate duplicate listings of the same model and retailer.
+    3. Ensure currency is standardized to '{currency}'.
+  expected_output: >
+    A validated and deduplicated dataset of product offers ready for deterministic scoring.
+  agent: data_collection_agent
+
+analysis_task:
+  description: >
+    Perform value analysis and compliance checking:
+    1. Check each offer against mandatory specifications: {mandatory_specs} and budget ceiling of {max_unit_price} {currency}.
+    2. Disqualify any product failing mandatory requirements or budget with clear justification.
+    3. Rank eligible products by value score based on company weights (price: {price_weight}, specifications: {spec_weight}).
+    4. Provide clear comparative strengths and weaknesses.
+  expected_output: >
+    A ranked list of candidate products with value scores, eligibility flags, strengths, weaknesses, and a recommended winner.
+  agent: procurement_analyst_agent
+
+report_task:
+  description: >
+    Draft an executive summary and final procurement recommendation:
+    1. State the top recommended product and why it offers optimal value for {company_name}.
+    2. Highlight the best budget-friendly alternative if the primary recommendation becomes unavailable.
+    3. Document research limitations such as price volatility or shipping considerations.
+  expected_output: >
+    A comprehensive executive summary and narrative explaining the procurement decision.
+  agent: report_writer_agent

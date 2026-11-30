@@ -1,0 +1,10 @@
+{
+  "product_category": "Laptop",
+  "intended_use": "Software development",
+  "quantity": 5,
+  "max_unit_price": 35000,
+  "currency": "EGP",
+  "market": "Egypt",
+  "mandatory": {"ram_gb": 16, "storage_gb": 512, "storage_type": "SSD"},
+  "preferred": {"ram_gb": 32, "storage_gb": 1024}
+}

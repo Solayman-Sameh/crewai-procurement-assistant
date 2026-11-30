@@ -1,0 +1,11 @@
+name: Vertex Technologies
+industry: Software development and IT services
+department: IT Procurement
+location: Cairo, Egypt
+market: Egypt
+currency: EGP
+condition: new
+ranking:
+  price_weight: 0.45
+  specification_weight: 0.55
+
